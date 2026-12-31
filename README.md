@@ -49,3 +49,8 @@ Node spawn points and zone sizes come from the pfQuest and pfQuest-turtle databa
 the herb and ore lists were checked against the OctoWow database (octowow.st/db).
 
 Made by ruin9k.
+
+## License
+
+[PolyForm Noncommercial 1.0.0](LICENSE.md): free to use, change and share for noncommercial purposes. Selling it is not allowed.
+The pfQuest data stays under its own MIT License: see [THIRD-PARTY.md](THIRD-PARTY.md).

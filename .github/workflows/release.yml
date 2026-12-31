@@ -49,7 +49,7 @@ jobs:
         if: steps.check.outputs.state != 'done'
         run: |
           mkdir -p build/BloomRoute
-          cp -r BloomRoute.toc BloomRoute_Mainline.toc Forever Vanilla media build/BloomRoute/
+          cp -r BloomRoute.toc BloomRoute_Mainline.toc Forever Vanilla media LICENSE.md THIRD-PARTY.md build/BloomRoute/
           cd build && zip -rqX "../${{ steps.version.outputs.zip }}" BloomRoute
 
       - name: Publish the release
